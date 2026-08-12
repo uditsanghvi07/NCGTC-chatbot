@@ -1,0 +1,56 @@
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Ingestion outputs / vector store
+data/scraped_pages.json
+data/downloaded_docs/
+data/downloaded_docs_index.json
+data/extraction_quality_report.json
+data/threshold_calibration_report.json
+data/collection_inspect.json
+data/phase3_scenario_report.json
+data/chroma/
+data/csv_store/
+data/uploaded_vectors.db
+data/knowledge_vectors.db
+data/.uploaded_docs_chroma_ok
+data/*.log
+data/*.db
+*.db
+chat_history.db
+
+# Uploaded admin documents
+uploads/
+
+# Frontend
+node_modules/
+admin/dist/
+widget/dist/
+admin/.env
+widget/.env
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Playwright
+.playwright/
+test-results/
+playwright-report/
