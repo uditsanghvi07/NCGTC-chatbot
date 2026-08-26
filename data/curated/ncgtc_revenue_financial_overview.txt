@@ -1,0 +1,32 @@
+NCGTC Revenue and Financial Overview
+
+Based on NCGTC's 11th Annual Report for the financial year ended 31 March 2025 (FY 2024–25), the correct corporate financial figures are as follows.
+
+FY 2024–25 revenue and income
+- Revenue from operations: approximately ₹29.20 crore (₹2,919.64 lakh)
+- Other income: approximately ₹3.82 crore (₹382.48 lakh), mainly interest on bank fixed deposits of about ₹3.72 crore
+- Total income: approximately ₹33.02 crore (₹3,302.11 lakh)
+
+FY 2023–24 comparison
+- Revenue from operations: approximately ₹25.85 crore
+- Total income: approximately ₹28.38 crore
+
+If asked "What was NCGTC's revenue in FY2024–25?", the accurate answer is revenue from operations of about ₹29.20 crore. If asked for total income, the answer is about ₹33.02 crore.
+
+Operating revenue composition (FY 2024–25)
+- Management fee received from trusts: approximately ₹21.11 crore
+- Cost reimbursement from trusts: approximately ₹8.08 crore
+- Operating revenue total: approximately ₹29.20 crore
+
+Profitability (FY 2024–25)
+- Total expenses: approximately ₹14.51 crore
+- Profit after tax (PAT): approximately ₹18.47 crore
+- Compared with FY 2023–24 PAT of about ₹19.09 crore, PAT declined slightly even though income rose, because expenses rose sharply (about ₹9.14 crore to ₹14.51 crore).
+
+Critical distinctions — do not confuse these numbers
+1. NCGTC corporate revenue / total income (about ₹29–33 crore) is the company's own financial performance.
+2. Committed guarantee corpus as of 31 March 2025 was approximately ₹94,222.50 crore across 14 guarantee trusts — this is NOT NCGTC revenue.
+3. Cumulative guarantees issued covered loans of roughly ₹9.02 lakh crore — this is guarantee scale / credit supported, NOT NCGTC revenue or Balance Sheet assets.
+4. CAG clarification: trust assets managed by NCGTC are not reflected in NCGTC's own Balance Sheet because they are not company assets.
+
+NCGTC is a Government of India trustee/administrator of credit guarantee schemes, not a conventional commercial bank. Its income mainly comes from trust management fees, cost reimbursements, and investment/interest income, not from adding up every scheme's guarantee-fee rate.

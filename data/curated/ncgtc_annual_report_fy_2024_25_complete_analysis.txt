@@ -1,0 +1,610 @@
+﻿NCGTC Annual Report FY 2024–25 — Complete Document Analysis
+
+1. What this report is about
+
+This is NCGTC's 11th Annual Report, covering the financial year ended 31 March 2025. NCGTC is a Government of India-owned company under the Ministry of Finance and functions primarily as a trustee and operator of credit-guarantee funds and trusts.
+
+Its fundamental purpose is not ordinary lending. Instead, NCGTC provides a guarantee mechanism that enables banks, NBFCs, MFIs and other Member Lending Institutions to extend credit to segments where borrowers may otherwise face difficulties because of inadequate collateral or higher perceived credit risk.
+
+The report covers both sides of the organisation:
+
+Operational side:
+Credit guarantee schemes → guarantees issued → lending institutions → beneficiaries
+
+Corporate financial side:
+Management fees + cost reimbursements + investment income → NCGTC revenue → operating expenses → profit
+
+This distinction becomes extremely important when interpreting the financial numbers.
+
+2. Corporate identity and basic information
+
+The registered company is National Credit Guarantee Trustee Company Limited (NCGTC).
+
+The report states that NCGTC was incorporated on 28 March 2014 and functions as a Union Government company limited by shares. Its registered office is in Bandra Kurla Complex, Mumbai. The principal sponsor is the Department of Financial Services, Ministry of Finance. The report lists M.A. Shah & Co. as statutory auditors for FY2024–25.
+
+The company's principal business activity is essentially:
+Operating various credit guarantee funds established or proposed to be established by the Government of India and other bodies.
+
+The Annual Return classifies this principal activity under NIC code 821, with 100% of the company's turnover attributed to this activity.
+
+3. Board and leadership
+
+The report contains the Board of Directors and key management structure.
+
+The Board included Government nominees, banking-sector representation, an independent director and NCGTC's executive leadership. The report records changes in directors during FY2024–25, including appointments and resignations.
+
+The report later identifies the key managerial personnel as:
+Durgesh Pandey — Chief Executive Officer & Whole-Time Director
+Smruti Dandekar — Company Secretary
+
+The report also records the appointment of Amitabh Nag as an additional/independent director and changes involving Manoj M. Ayyappan, Partha Ray and Challa Sreenivasulu Setty.
+
+4. Chairman's message — what management considers important
+
+The Chairman describes FY2024–25 as another year of steady progress.
+
+The major point is that NCGTC expanded responsible credit access to underserved sections through its guarantee mechanisms.
+
+The Chairman specifically highlights sectors including:
+MSMEs, Education, Agriculture, Skill development, Startups, Other underserved segments
+
+As of 31 March 2025, NCGTC was managing 14 credit guarantee funds, with a cumulative committed corpus of ₹94,222.50 crore.
+
+The Chairman also reports:
+364.92 lakh guarantees issued cumulatively
+Guarantee value of approximately ₹9.01 lakh crore
+Year-on-year growth of 23.86% in number
+Year-on-year growth of 18.50% in value
+
+These are guarantee-system figures, not NCGTC's own revenue.
+
+5. CEO's message
+
+The CEO describes NCGTC as an umbrella organisation for credit guarantee schemes in India.
+
+Three new schemes were added during the year:
+Credit Guarantee Scheme for e-NWR Based Pledge Financing (CGS-NPF)
+Mutual Credit Guarantee Scheme for MSMEs (MCGS-MSME)
+Credit Risk Guarantee Fund Trust for Low Income Housing (CRGFTLIH)
+
+The CEO also highlights the technology infrastructure supporting the organisation.
+
+NCGTC states that its B2B digital platform has streamlined:
+guarantee issuance, claim settlement, processing, transparency, operational efficiency
+
+The report also says NCGTC upgraded its information-security certification to ISO/IEC 27001:2022 and completed a surveillance audit.
+
+6. The 14 schemes managed by NCGTC
+
+During FY2024–25, NCGTC states that it managed 14 guarantee schemes/trusts:
+CGFEL — Credit Guarantee Fund Scheme for Educational Loans
+CGFSD — Credit Guarantee Fund Scheme for Skill Development
+CGFF — Credit Guarantee Fund for Factoring
+CGFMU — Credit Guarantee Fund for Micro Units
+CGFSI — Credit Guarantee Fund for Stand-Up India
+ECLGS — Emergency Credit Line Guarantee Scheme
+LGSCAS — Loan Guarantee Scheme for COVID Affected Sectors
+CGSMFI — Credit Guarantee Scheme for MFIs
+LGSCATSS — Loan Guarantee Scheme for COVID Affected Tourism Service Sector
+CGSS — Credit Guarantee Scheme for Startups
+GFCD/GFCD-type Corporate Debt guarantee scheme
+CRGFTLIH — Credit Risk Guarantee Fund Trust for Low Income Housing
+CGS-NPF — Credit Guarantee Scheme for e-NWR Based Pledge Financing
+MCGS-MSME — Mutual Credit Guarantee Scheme for MSMEs
+
+7. NCGTC's technology architecture
+
+The principal in-house B2B platform is:
+SURGE — System for Underwriting, Reassurance & Guarantee Endorsement
+
+It supports higher transaction volumes, automation, reduced paperwork, reduced manual intervention, and guarantee processing.
+
+There is also a dedicated B2B platform for ECLGS supporting:
+MLI onboarding → guarantee application → CGPAN generation → claims management → recovery tracking
+
+Both platforms are hosted on Government Community Cloud infrastructure.
+The report states that the primary data centre is in Mumbai, with a disaster-recovery site in Bangalore.
+
+8. Information security
+
+NCGTC states that its Information Security Management System was upgraded from ISO/IEC 27001:2013 → ISO/IEC 27001:2022.
+It also completed the first surveillance audit and an additional audit related to its change of office premises.
+An IT Strategy Committee was constituted, with an independent director and external IT expert involvement. Cybersecurity is specifically identified as one of the committee's areas of responsibility.
+
+9. Corpus — very important distinction
+
+The report states that NCGTC had a committed corpus of ₹94,222.50 crore across its 14 guarantee trusts as of 31 March 2025.
+It also states that total surplus funds, including investments, stood at approximately ₹53,047.47 crore.
+
+These numbers should not be interpreted as NCGTC revenue.
+
+Think of them as:
+Corporate revenue from operations: ₹29.20 crore
+Total income: ₹33.02 crore
+Committed guarantee corpus: ₹94,222.50 crore
+Surplus funds including investments: ₹53,047.47 crore
+
+These represent completely different financial concepts.
+
+10. Overall operational snapshot
+
+Since commencement of operations, NCGTC had issued 3,64,92,343 guarantees covering loans amounting to approximately ₹9,01,963.73 crore as of 31 March 2025.
+
+For ECLGS alone: 1,19,52,715 guarantees were issued for loans amounting to approximately ₹3,68,108.04 crore.
+
+Across eight other trusts, the report reports approximately ₹5,33,855.68 crore of guarantees covering approximately 2,45,39,628 beneficiaries.
+
+11. Revenue — the correct numbers
+
+FY2024–25:
+Revenue from operations: ₹2,919.64 lakh = ₹29.1964 crore
+Other income: ₹382.48 lakh = ₹3.8248 crore
+Total income: ₹3,302.11 lakh = ₹33.0211 crore
+
+FY2023–24:
+Revenue from operations: ₹2,584.59 lakh = ₹25.8459 crore
+Other income: ₹253.05 lakh = ₹2.5305 crore
+Total income: ₹2,837.64 lakh = ₹28.3764 crore
+
+Therefore:
+If somebody asks "What was NCGTC's revenue in FY2024–25?" the technically accurate answer is Revenue from operations = ₹29.20 crore.
+If they ask "What was NCGTC's total income?" Answer: ₹33.02 crore.
+
+The report itself breaks operating revenue into management fees from trusts and cost reimbursement from trusts.
+
+12. Revenue composition
+
+FY2024–25:
+Management fee received from trusts: ₹2,111.21 lakh = ₹21.1121 crore
+Cost reimbursement from trusts: ₹808.42 lakh = ₹8.0842 crore
+Therefore Operating revenue = ₹29.1964 crore
+
+NCGTC's core operating model is largely based on management fees and reimbursement of costs associated with managing the guarantee trusts.
+
+13. Other income
+
+Other income was ₹382.48 lakh = ₹3.8248 crore.
+The major component was Interest income on fixed deposits with banks = ₹372.09 lakh = ₹3.7209 crore.
+Other sundry income was approximately ₹10.39 lakh.
+
+So NCGTC's income model is:
+Trust management fees + trust cost reimbursements + bank investment interest + other income
+
+14. Revenue growth pattern
+
+Operating revenue increased from ₹25.85 crore → ₹29.20 crore (approximately 13% growth).
+Total income increased from ₹28.38 crore → ₹33.02 crore (approximately 17% growth).
+The Board's report states total income growth of approximately 16.37%.
+
+15. Profitability
+
+FY2024–25:
+Total income: ₹33.0211 crore
+Total expenses: ₹14.5142 crore
+Profit before tax: ₹18.5069 crore
+Profit after tax: ₹18.4670 crore
+
+FY2023–24:
+Total income: ₹28.3764 crore
+Total expenses: ₹9.1447 crore
+Profit before tax: ₹19.2317 crore
+Profit after tax: ₹19.0890 crore
+
+Revenue increased, but PAT decreased slightly because expenses increased substantially from approximately ₹9.14 crore → ₹14.51 crore (roughly 59%).
+Consequently PAT fell from approximately ₹19.09 crore → ₹18.47 crore.
+
+16. Why did expenses increase?
+
+Biggest components include employee benefits, software expenses, professional and consultancy fees, outsourced staff, lease rent, IT-related expenses, and other operating expenses.
+
+Software expenses increased from approximately ₹1.72 crore → ₹3.71 crore.
+Professional/consultancy fees increased from approximately ₹0.83 crore → ₹1.43 crore.
+Lease rent increased from approximately ₹0.59 crore → ₹1.51 crore.
+
+This suggests FY2024–25 involved significant spending on technology, infrastructure, professional support and organisational operations.
+
+17. Profitability pattern across years
+
+FY2022–23: Gross total income ₹20.8158 crore; PAT ₹9.9995 crore
+FY2023–24: Total income ₹28.3764 crore; PAT ₹19.0890 crore
+FY2024–25: Total income ₹33.0211 crore; PAT ₹18.4670 crore
+
+Income has grown strongly, but profitability has not followed the same upward trajectory in FY2024–25 because operating expenditure rose substantially.
+
+18. Scheme 1 — CGFMU
+
+Credit Guarantee Fund for Micro Units provides portfolio guarantees for collateral-free micro loans up to ₹20 lakh, subject to scheme conditions.
+
+Cumulative FY2024–25 figures:
+2,32,71,408 guarantees
+₹4,48,675.61 crore cumulative sanctioned amount covered
+
+During FY2024–25 alone: ₹1,30,498.76 crore was guaranteed.
+Outstanding guaranteed loan amount: ₹3,03,863.63 crore.
+Cumulative guarantee fees received: ₹8,384.38 crore.
+Cumulative claims settled: ₹7,972.68 crore.
+Public-sector banks accounted for approximately 51.34% of the number of loans and 71.85% of cumulative sanction amount.
+
+19. CGFMU — borrower pattern
+
+About 58% of loans were to women borrowers.
+Around 90.55% of loans were below ₹5 lakh.
+Approximately 42% were Shishu loans; 45% Kishor; 6% Tarun; around 3% other.
+SHG lending showed significant growth, with approximately 61% growth in sanction amount during FY2024–25.
+
+20. CGFMU geographic pattern
+
+Data is divided into South, East, West, North, Central, North-East India, and Lakshadweep/Andaman & Nicobar.
+South India has the largest number of loan records and the largest guarantee exposure.
+
+21. CGFEL — Education Loans
+
+Credit Guarantee Fund for Education Loans provides guarantee coverage against default on eligible education loans up to ₹7.5 lakh.
+
+Cumulative: 11,82,797 loans covering ₹46,674.28 crore as of 31 March 2025.
+FY2024–25: ₹8,756.47 crore of loans guaranteed.
+Outstanding guaranteed loan amount: ₹26,466.31 crore.
+Guarantee fees received: ₹534.67 crore.
+Claims settled: ₹427.18 crore.
+Public-sector banks represented the overwhelming majority of the exposure.
+
+22. CGFEL — outreach
+
+66% of guaranteed loans are up to ₹4 lakh.
+Approximately 43% of beneficiaries are female.
+
+23. Stand-Up India — CGFSI
+
+Targets Women entrepreneurs, SC entrepreneurs, ST entrepreneurs.
+Supports credit facilities generally in the range of above ₹10 lakh to ₹1 crore.
+
+Cumulative: 68,830 loans covering ₹11,751.59 crore.
+FY2024–25: ₹1,244.01 crore guaranteed.
+Outstanding live guaranteed loans: ₹6,373.18 crore.
+Guarantee fees received since inception: ₹399.16 crore.
+Claims settled: ₹339.40 crore.
+
+24. Stand-Up India — gender pattern
+
+Women account for approximately 84% of guaranteed loans.
+Approximately 95% of the exposure is in loans up to ₹50 lakh.
+
+25. Skill Development — CGFSD
+
+Guarantees skill-development loans ranging from approximately ₹5,000 to ₹7.5 lakh.
+Cumulative: 11,729 loans covering ₹136.41 crore.
+Outstanding guaranteed amount: ₹72.60 crore.
+Guarantee fees received: ₹1.86 crore.
+Loans settled: ₹4.71 crore.
+Approximately 46% of borrowers are women and about 8% of loans are below ₹50,000.
+
+26. ECLGS — the huge COVID programme
+
+Provided 100% guarantee coverage for eligible loans extended by banks/FIs/NBFCs to businesses/MSMEs.
+The scheme closed for fresh guarantees on 31 March 2023.
+
+Historical scale:
+1.19 crore businesses including approximately 1.13 crore MSMEs were covered.
+Total guaranteed amount: ₹3.68 lakh crore including approximately ₹2.43 lakh crore to MSMEs.
+Claims settled through March 2025: ₹2,705.13 crore.
+There was no guarantee fee under ECLGS.
+
+27. ECLGS borrower structure
+
+MSMEs: approximately 95.17% of borrowers
+MUDRA borrowers: approximately 77.84%
+Women borrowers: approximately 68.29%
+Retail trade: approximately 60.23%
+
+28. ECLGS lending institution pattern
+
+Distributed across Public-sector banks, Private-sector banks, NBFCs, Small Finance Banks, Foreign banks, Regional Rural Banks, Cooperative banks, Financial institutions.
+Public-sector and private-sector banks dominate monetary exposure; NBFCs also represent a substantial portion.
+
+29. LGSCAS — COVID affected sectors
+
+Focused on healthcare infrastructure: hospitals, clinics, medical colleges, diagnostic centres, vaccine facilities, oxygen/ventilator-related facilities, public healthcare facilities.
+Closed for fresh guarantees on 31 March 2023.
+Cumulative loans guaranteed: ₹15,964.30 crore
+Beneficiaries: 3,829
+NPAs reported: 47, amounting to approximately ₹116.82 crore.
+There was no guarantee fee.
+
+30. LGSCAS — project pattern
+
+Service-sector exposure above 90%.
+Approximately 70% of guaranteed loans were greenfield projects.
+Approximately 62.47% of those were in non-aspirational districts.
+
+31. CGSMFI
+
+Designed to enable funding to NBFC-MFIs/MFIs for financing small borrowers.
+Closed for fresh guarantees on 31 March 2022.
+24 Member Lending Institutions; 262 guarantees; approximately ₹10,000 crore sanctioned to participating NBFC-MFIs/MFIs; around 24 lakh small borrowers potentially supported; approximately 99.85% women beneficiaries.
+There was no guarantee fee.
+
+32. Tourism COVID scheme — LGSCATSS
+
+Supported tourist guides, travel/tourism stakeholders, eligible tourism businesses affected by COVID.
+Loans guaranteed: ₹6.82 crore; Borrowers: 496; NPAs: 26 totalling approximately ₹0.22 crore.
+No claims had been lodged according to the report.
+Women represented approximately 8% of the guaranteed amount.
+
+33. Startup scheme — CGSS
+
+Provides guarantee support to eligible startups for collateral-free debt financing.
+Cumulative: 277 loans; Amount: ₹646.68 crore (approximately 89% growth in sanction amount).
+Guarantee fees received since inception: ₹8.14 crore.
+NPAs: None reported.
+
+34. Startup financing pattern
+
+Term loans approximately 24%; Working capital approximately 76%.
+Women represented approximately 8% of the total guaranteed amount.
+Exposure across manufacturing, services, trading, agriculture.
+
+35. Corporate Debt Guarantee Scheme
+
+Provides a 100% guarantee mechanism for debt raised by an alternative investment fund under relevant SEBI regulations for market stabilisation during market dislocation.
+The report states that the scheme had not yet seen transactions because it would be activated when relevant market conditions arise.
+
+36. Factoring guarantee scheme
+
+Credit Guarantee Fund for Factoring aims to provide partial guarantee support against factored MSME receivables.
+The report says the scheme had not yet commenced operations during the reporting period.
+
+37. Low-income housing — CRGFTLIH
+
+Aims to create an enabling environment for housing finance to EWS and LIG.
+Partial guarantee cover on eligible home loans.
+Income thresholds include annual household income up to approximately ₹3 lakh for EWS and ₹6 lakh for LIG.
+The scheme was transferred/managed by NCGTC from 16 January 2025.
+
+38. MCGS-MSME
+
+Mutual Credit Guarantee Scheme for MSMEs provides guarantee coverage for eligible MSME financing.
+Can support loans up to approximately ₹100 crore for eligible MSMEs, particularly for purchase of equipment and machinery.
+Allows structures involving term loans, part loan, and guarantee-covered structures depending on scheme conditions.
+
+39. CGS-NPF
+
+Credit Guarantee Scheme for e-NWR Based Pledge Financing supports pledge finance against electronic Negotiable Warehouse Receipts (e-NWRs).
+Allows eligible lenders to provide financing against commodities stored in registered warehouses.
+The scheme provides partial guarantee cover.
+
+40. Human resources
+
+As of 31 March 2025: 22 staff were on rolls; 19 staff were on staff/other arrangements for day-to-day operations.
+Structure, recruitment process and HR policies were formalised as operations expanded.
+
+41. Dividend policy
+
+NCGTC did not recommend a dividend for FY2024–25.
+The Board considered it prudent to conserve liquidity and strengthen the company's financial position because the company was still viewed as being in a developmental stage.
+
+42. Shareholding
+
+NCGTC is effectively 100% Government controlled.
+President of India — 99,99,999 shares
+Shri Shrikant Namdeo, nominee of Government of India — 1 share
+Total: 1,00,00,000 shares with face value of ₹10 per share.
+Paid-up capital = ₹10 crore.
+Authorised capital is ₹20 crore.
+
+43. Debt position
+
+Essentially zero indebtedness: no secured loans, no unsecured loans, no deposits, no outstanding principal, no interest outstanding.
+Consistent with the trustee/management model rather than a leveraged commercial-lending model.
+
+44. Management remuneration
+
+FY2024–25:
+CEO gross salary: approximately ₹1.143 crore
+Company Secretary: approximately ₹9.60 lakh
+Total: approximately ₹1.234 crore
+No stock options, sweat equity or profit-based commissions.
+
+45. CSR
+
+NCGTC contributed ₹28.50 lakh towards the Prime Minister's CARES Fund during FY2024–25.
+CSR requirement was approximately ₹28.48 lakh; spent approximately ₹28.50 lakh. Met/exceeded required CSR expenditure.
+
+46. Audit conclusion
+
+Statutory auditors issued an unqualified opinion on NCGTC's FY2024–25 financial statements.
+CAG's supplementary audit also stated that nothing significant came to its knowledge that required a comment or supplement to the statutory auditor's report.
+
+47. CAG's important clarification
+
+The assets managed through NCGTC's various trusts are not reflected in NCGTC's Balance Sheet, because those assets do not form part of NCGTC's own company assets.
+Therefore: ₹94,222.50 crore committed trust corpus ≠ NCGTC Balance Sheet assets.
+This is perhaps the single most important conceptual distinction in the entire report.
+
+48. Internal financial controls
+
+Auditors concluded that NCGTC had, in all material respects, an adequate internal financial-control system over financial reporting and that those controls were operating effectively as of 31 March 2025.
+
+49. Auditor's broader findings
+
+Accounting records were properly maintained; financial statements agreed with the books; accounting standards were complied with; directors were not disqualified; no pending litigation identified; no material foreseeable losses on long-term contracts; no undisclosed dividend issue; accounting software had an audit-trail facility; no instance of tampering with the audit trail identified; NCGTC had not taken loans or borrowings from lenders.
+
+50. Risk management
+
+NCGTC has an Enterprise Risk Management Policy for both NCGTC and its trusts.
+Objective: identify → assess → quantify → mitigate → monitor material risks.
+A Risk Management Committee was constituted involving senior NCGTC officials and an external independent domain expert.
+
+51. Accounting policies
+
+Financial statements prepared under Indian accounting principles and applicable accounting standards using accrual basis and historical-cost convention.
+Useful lives include: Furniture & fixtures 10 years; Office equipment 5 years; Computers & peripherals 3 years; Software 5 years; Websites 5 years; Other intangible assets 10 years.
+
+52. How NCGTC recognises revenue
+
+Fees for certain schemes such as CGFEL, CGFMU, CGFSD use a dual structure involving fixed fee based on committed corpus + flexible component based on transactions.
+For schemes such as GFCD, CGSS, CGS-NPF the fee is based on the fixed component of committed corpus.
+For other trusts, including ECLGS, CGFSI, CGFF, CGSMFI, LGSCAS, LGSCATSS, CRGFTLIH and MCGS-MSME, fees are based on actual costs incurred by the company.
+This explains why you should not simply take every scheme's guarantee-fee rate and add it together to calculate NCGTC revenue.
+
+53. Investments and interest
+
+Investments classified into current and non-current.
+Interest income from bank deposits recognised on an accrual basis.
+Approximately ₹3.72 crore interest income in FY2024–25.
+
+54. Balance Sheet as of 31 March 2025
+
+Equity & liabilities: Share capital ₹10.00 crore; Reserves & surplus ₹61.94 crore; Long-term provisions ~₹0.20 crore; Current liabilities/provisions remaining balance.
+Total: ₹73.8474 crore
+Total assets: ₹73.8474 crore (previous year approximately ₹55.3852 crore).
+
+55. Reserves and surplus
+
+Increased from ₹43.4741 crore → ₹61.9411 crore during the year, primarily reflecting accumulation of profit because the company did not distribute dividends.
+
+56. Cash position
+
+Cash and bank balances increased from approximately ₹40.56 crore → ₹53.01 crore.
+Cash and cash equivalents specifically were approximately ₹14.46 crore, with additional bank deposits/investments classified separately.
+
+57. Cash-flow pattern FY2024–25
+
+Net cash from operating activities: ₹11.7344 crore
+Net cash used in investing activities: ₹8.3862 crore
+Net financing cash flow: ₹0
+Net increase in cash: ₹3.3482 crore
+Cash and cash equivalents: ₹11.1088 crore → ₹14.4569 crore.
+
+58. Trade receivables
+
+Increased to approximately ₹9.2871 crore from ₹7.3528 crore.
+Majority consists of amounts receivable from the various guarantee trusts.
+Aging table shows reported receivables as less than six months outstanding, with no disputed/doubtful amount shown.
+
+59. Fixed deposits and investments
+
+Other non-current assets included deposits, accrued interest, term deposits with maturity beyond 12 months.
+Term-deposit amount increased significantly, indicating substantial liquidity/investment balances rather than a highly leveraged structure.
+
+60. Employee expenses
+
+Employee benefit expense increased from approximately ₹3.9681 crore → ₹5.1607 crore.
+Consists primarily of salaries and wages, gratuity, employee welfare.
+
+61. Major other expenses FY2024–25
+
+Software expenses: ₹3.7061 crore
+Professional & consultancy: ₹1.4253 crore
+Outsourced staff: ₹1.3387 crore
+Lease rent: ₹1.5098 crore
+CSR: ₹0.285 crore
+Travel/conveyance: ₹0.2132 crore
+Telephone/internet: ₹0.0739 crore
+Office expenses: ₹0.1833 crore
+Total other expenses: ₹9.1350 crore.
+
+62. Employee gratuity
+
+Actuarial assumptions include Discount rate 6.80%; Salary growth rate 15%; age-based withdrawal assumptions.
+Closing gratuity provision increased to approximately ₹12.87 lakh from approximately ₹5.98 lakh.
+
+63. Lease commitments
+
+Not later than one year: ₹1.6486 crore
+Later than one year but not later than five years: ₹5.3233 crore
+Later than five years: Nil
+Lease expense recognised during FY2024–25 approximately ₹1.51 crore.
+
+64. Income tax
+
+The company states that it is exempt from payment of income tax, and therefore no current/deferred income-tax provision was made in FY2024–25.
+
+65. Earnings per share
+
+FY2024–25: Basic EPS = ₹18.47; Diluted EPS = ₹18.47
+FY2023–24: Basic EPS = ₹19.09; Diluted EPS = ₹19.09
+Slight decline reflects the reduction in PAT.
+
+66. Financial ratios
+
+Includes current ratio, debt-equity, debt service coverage, ROE, inventory turnover, trade receivables/payables turnover, net capital turnover, net profit ratio, ROCE, ROI.
+Because NCGTC has essentially no borrowing, conventional debt-related ratios are less meaningful.
+Some ratios are not applicable or are affected by the company's business structure.
+
+67. Related-party transactions
+
+NCGTC manages several trusts where it acts as trustee, including CGFSD, CGFF, CGFEL, CGFMU, CGFSI, ECLGS, CGSMFI, LGSCAS, LGSCATSS, CGSS, Corporate Debt Guarantee Fund, CGS-NPF, MCGS-MSME, CRGFTLIH.
+The company is generally shown as trustee rather than owner of these funds.
+
+68. Management fees from schemes FY2024–25 examples
+
+CGFSD: ~₹2.07 crore
+CGFEL: ~₹8.64 crore
+CGFMU: ~₹6.85 crore
+CGFSI reimbursement: ~₹0.84 crore
+ECLGS reimbursement: ~₹3.67 crore
+CGSS: ₹1.50 crore
+Corporate Debt: ~₹1.55 crore
+CGS-NPF: ₹0.50 crore
+CRGFTLIH: ~₹0.24 crore
+MCGS-MSME: ₹0.05 crore
+
+Different schemes contribute differently to NCGTC's operating economics.
+
+69. Important accounting exception — LGSCATSS
+
+For the COVID tourism guarantee trust, management fees are based on actual costs incurred.
+However, NCGTC says that the Ministry of Finance may be unlikely to provide further funds to the scheme, creating uncertainty around recovery of those costs.
+Consequently, NCGTC recognises the income when it is realised rather than automatically recognising the expected amount.
+
+70. No subsidiaries or joint ventures
+
+No subsidiary, no joint venture, no associate company, and no joint venture arrangement.
+
+71. No borrowing model
+
+NCGTC has not taken loans from banks; has no major borrowing; has no deposits under Section 73; has not issued debt instruments; has no term loans; has no working-capital borrowing.
+
+72. No material legal problems reported
+
+No pending litigation; no material foreseeable loss from long-term contracts; no wilful-default status; no material fraud reported; no benami-property proceedings; no major regulatory orders affecting going concern; no major charge registered with the Registrar of Companies.
+
+73. Overall pattern of NCGTC — five layers
+
+Layer 1 — Government ownership: Government of India → NCGTC (government-controlled).
+Layer 2 — Trust management: NCGTC → Credit Guarantee Trusts (trustee/manager).
+Layer 3 — Lending institutions: Trust guarantee → Banks/NBFCs/MFIs/other MLIs.
+Layer 4 — Beneficiaries: MSMEs, micro borrowers, women entrepreneurs, students, skill-development borrowers, startups, farmers, SHGs, low-income housing borrowers, healthcare projects, tourism stakeholders.
+Layer 5 — Economic impact: Guarantee → greater lender confidence → more credit → financial inclusion → economic activity.
+
+74. The biggest numbers in the report FY2024–25
+
+Revenue from operations: ₹29.20 Cr
+Total income: ₹33.02 Cr
+PAT: ₹18.47 Cr
+Total expenses: ₹14.51 Cr
+Paid-up capital: ₹10 Cr
+Reserves & surplus: ₹61.94 Cr
+Total assets: ₹73.85 Cr
+Committed guarantee corpus: ₹94,222.50 Cr
+Surplus funds incl. investments: ₹53,047.47 Cr
+Cumulative guarantees: 3.649 crore
+Cumulative guaranteed amount: ₹9.02 lakh Cr approx.
+ECLGS guarantees: 1.19 crore
+ECLGS guaranteed amount: ₹3.68 lakh Cr
+CSR expenditure: ₹28.50 lakh
+Basic EPS: ₹18.47
+
+75. The single biggest misconception to avoid
+
+NCGTC's ₹94,222.50 crore corpus is NOT its revenue.
+₹33.02 crore is total income, while ₹29.20 crore is revenue from operations.
+The ₹9 lakh+ crore guarantee figure represents credit/loan amounts covered through guarantees, not NCGTC's own assets or revenue.
+The CAG specifically explains that trust assets managed by NCGTC are not reflected in NCGTC's Balance Sheet because those assets do not belong to the company itself.
+
+76. Final financial picture
+
+NCGTC itself is a relatively small corporate entity financially, with approximately ₹33 crore total income and ₹18.47 crore PAT in FY2024–25.
+But the ecosystem it manages is enormous, with approximately ₹94,222.50 crore of committed guarantee corpus and cumulative guarantees of roughly ₹9.02 lakh crore.
+Comparing NCGTC with a conventional bank based only on its ₹29–33 crore annual income would be misleading. Its economic significance comes primarily from its guarantee infrastructure and ability to enable credit through banks and other lending institutions, rather than from its own corporate balance sheet.
+The FY2024–25 report shows that NCGTC is simultaneously expanding its scheme portfolio, strengthening its technology infrastructure, investing in cybersecurity, increasing operational expenditure, and maintaining a very low-leverage financial structure.
