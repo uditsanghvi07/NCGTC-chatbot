@@ -1,0 +1,28 @@
+CGSS — Credit Guarantee Scheme for Start-ups. Curated from the official NCGTC product page.
+
+Official page: https://www.ncgtc.in/en/product-details/CGSS/Credit-Guarantee-Scheme-for-Start-ups-(CGSS)
+Date of commencement: 6 October 2022
+Sponsored by: Department for Promotion of Industry and Internal Trade, Ministry of Commerce & Industry
+
+Objective: Guarantee coverage to eligible member institutions for funding they provide to eligible Start-ups.
+
+Quantum / maximum cover:
+Maximum guarantee cover per borrower up to Rs.20 crore.
+
+Extent of the guarantee — transaction-based:
+- 85% of amount in default for loans up to Rs.10 crore
+- 75% of amount in default for loans exceeding Rs.10 crore
+- Maximum guarantee cover per borrower shall not exceed Rs.20 crore
+
+Extent of the guarantee — umbrella-based:
+Actual losses or up to a maximum of 5% of pooled investment on which cover is being taken from the fund in Startups, whichever is lower, subject to a maximum of Rs.20 crore per borrower.
+
+Eligible institutions: financial intermediaries (Banks, FIs, NBFCs, AIFs) engaged in lending/investing.
+
+Eligible borrower:
+- Startup as recognized by DPIIT as per Gazette Notifications issued from time to time
+- Startup not in default to any lending/investing institution and not classified as NPA as per RBI guidelines
+
+Documents listed on the official page include Gazette Notification CGSS 8th May 2025 and FAQ CGSS 2025-2026. Prefer those dated 2025/2026 sources over older MI lists when they are in CONTEXT.
+
+Do not apply CGFSI/CGSSI Stand-Up India slabs or CGFMU portfolio caps to CGSS.

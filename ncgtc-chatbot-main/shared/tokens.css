@@ -1,0 +1,72 @@
+/*
+ * NCGTC brand design tokens — logo blue + orange, glass UI.
+ * Import in admin/ and widget/ apps.
+ */
+:root {
+  /* Brand — from official NCGTC logo */
+  --color-deep: #004c83;
+  --color-mid: #1a6fad;
+  --color-accent: #f5a623;
+  --color-accent-soft: #ffc857;
+  --color-teal: #3db8d0;
+  --color-cream: #fff4e0;
+  --color-surface: rgba(255, 255, 255, 0.62);
+  --color-canvas: #e8f1f8;
+  --color-text: #0f2a3d;
+  --color-text-muted: #5a7388;
+  --color-white: #ffffff;
+
+  /* Glass surfaces */
+  --glass-bg: rgba(255, 255, 255, 0.48);
+  --glass-bg-strong: rgba(255, 255, 255, 0.68);
+  --glass-bg-dark: rgba(0, 52, 95, 0.55);
+  --glass-border: rgba(255, 255, 255, 0.55);
+  --glass-border-dark: rgba(255, 255, 255, 0.18);
+  --glass-blur: 18px;
+  --glass-shadow: 0 10px 40px rgba(0, 52, 95, 0.14);
+
+  /* Gradients */
+  --gradient-brand: linear-gradient(135deg, #004c83 0%, #1a6fad 48%, #f5a623 100%);
+  --gradient-brand-soft: linear-gradient(
+    145deg,
+    rgba(0, 76, 131, 0.9) 0%,
+    rgba(26, 111, 173, 0.75) 50%,
+    rgba(245, 166, 35, 0.55) 100%
+  );
+  --gradient-accent: linear-gradient(135deg, #f5a623 0%, #ffc857 55%, #1a6fad 100%);
+  --gradient-mesh: radial-gradient(
+      ellipse 80% 60% at 12% 18%,
+      rgba(245, 166, 35, 0.35),
+      transparent 55%
+    ),
+    radial-gradient(ellipse 70% 50% at 88% 12%, rgba(0, 76, 131, 0.28), transparent 50%),
+    radial-gradient(ellipse 60% 45% at 70% 85%, rgba(61, 184, 208, 0.22), transparent 55%),
+    linear-gradient(160deg, #dceaf5 0%, #f3f7fb 45%, #ffe9c4 100%);
+
+  /* Derived / semantic */
+  --color-border-subtle: color-mix(in srgb, var(--color-mid) 18%, transparent);
+  --color-border-strong: color-mix(in srgb, var(--color-mid) 32%, transparent);
+  --color-sidebar: color-mix(in srgb, var(--color-deep) 78%, #001a2e);
+  --color-sidebar-hover: color-mix(in srgb, var(--color-deep) 55%, var(--color-mid));
+  --color-sidebar-active: color-mix(in srgb, var(--color-accent) 28%, var(--color-deep));
+  --color-composer-ring: color-mix(in srgb, var(--color-deep) 22%, transparent);
+  --color-error-muted: #a14a4a;
+  --color-focus-ring: var(--color-accent);
+
+  --font-sans: "Manrope", "Inter", system-ui, sans-serif;
+  --text-base: 15px;
+  --leading-body: 1.5;
+  --radius-xl: 1rem;
+  --radius-full: 9999px;
+  --shadow-panel: var(--glass-shadow);
+  --shadow-composer: 0 8px 32px rgba(0, 52, 95, 0.12);
+
+  --motion-duration: 180ms;
+  --motion-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-duration: 0ms;
+  }
+}

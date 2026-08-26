@@ -1,0 +1,25 @@
+ECLGS versions — do not mix COVID-era ECLGS with ECLGS 5.0.
+
+There are two different NCGTC product pages:
+
+1) Current: ECLGS 5.0
+URL: https://www.ncgtc.in/en/product-details/ECLGS5/Emergency-Credit-Line-Guarantee-Scheme-(ECLGS)-5.0
+- Commencement: 08.05.2026
+- Context: West Asia crisis; additional working capital term loans via MLIs
+- Eligibility / outstanding reference date: 31.03.2026 (Q4 FY 2025–26 peak, 01.01.2026–31.03.2026)
+- Guarantee fee: Nil
+- Sanction window: up to 31.03.2027 or until guarantees of Rs.2,55,000 crore are issued, whichever is earlier
+- Cover: 100% MSME amount in default; 90% non-MSME and airline
+
+2) Historical / closed: Emergency Credit Line Guarantee Scheme (ECLGS) — COVID
+URL: https://www.ncgtc.in/en/product-details/ECLGS/Emergency-Credit-Line-Guarantee-Scheme-(ECLGS)
+- Commencement: 23.05.2020
+- Context: Covid 2019 lockdowns / liquidity crunch
+- Quantum: 20-50% of loan outstanding as on 29/02/2020, 31/03/2021 or 31/01/2022, as per eligibility norm
+- Guarantee coverage: 100% of the amount in default
+- Guarantee Fees: Nil
+- Status of the Scheme: Closed for issue of Guarantees
+
+Rule for answers:
+- If the user asks about ECLGS, ECLGS 5.0, current ECLGS, fees, or eligibility without mentioning COVID / 2020: use ECLGS 5.0 only. Do not quote 29 Feb 2020 cut-offs.
+- If the user asks about COVID ECLGS, 2020 scheme, or the closed scheme: use the COVID ECLGS page and state that it is closed for issue of guarantees.

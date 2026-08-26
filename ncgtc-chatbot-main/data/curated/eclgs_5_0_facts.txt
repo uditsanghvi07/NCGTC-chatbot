@@ -1,0 +1,39 @@
+ECLGS 5.0 — curated facts from the official NCGTC product page (not COVID-era ECLGS).
+
+Official page: https://www.ncgtc.in/en/product-details/ECLGS5/Emergency-Credit-Line-Guarantee-Scheme-(ECLGS)-5.0
+Scheme name: Emergency Credit Line Guarantee Scheme (ECLGS) 5.0
+Date of commencement: 08.05.2026
+Sponsored by: Department of Financial Services, Ministry of Finance
+
+Do not mix these rules with the older COVID ECLGS page (product-details/ECLGS), which used cut-offs such as 29/02/2020 and is listed as closed for issue of guarantees.
+
+Salient objective:
+The Scheme is introduced as a targeted response to the exceptional circumstances caused by the West Asia crisis. It aims to support borrowers by encouraging MLIs to provide additional working capital term loans for business continuity and stability.
+
+Quantum of assistance:
+- MSMEs/Non MSMEs (except Airline sector): Up to 20% of the peak fund-based working capital outstanding during the fourth quarter of FY 2025–26 (i.e. between 01.01.2026 and 31.03.2026, both days inclusive). Ceiling: Rs.100 crore per borrower.
+- Airline sector: Up to 100% of the total peak credit outstanding (fund-based and non-fund based) during the fourth quarter of FY 2025–26 (01.01.2026 to 31.03.2026, both inclusive). Ceiling: Rs.1,500 crore per borrower (any amount beyond Rs.1,000 crore and up to Rs.1,500 crore only with proportionate equity contribution from promoters/owners).
+
+Guarantee coverage:
+- 100% on Amount in Default for MSMEs
+- 90% on Amount in Default for non-MSMEs as well as Airline sector
+
+Eligible lenders: Scheduled Commercial Banks; Scheduled Urban Co-operative Banks (SUCBs); NBFCs registered with RBI; Financial Institutions as defined in the RBI Act.
+
+Status / window:
+The Scheme would be applicable to all loans sanctioned from the date of issue of these guidelines by NCGTC up to 31.03.2027 or till guarantees for an amount of Rs.2,55,000 crore are issued, whichever is earlier.
+
+Eligible borrowers (MSMEs/Non MSMEs except Airline):
+- Fund-based working capital limits from MLIs as on 31.03.2026.
+- Credit facilities categorised as standard (excluding SMA-2) as on 31.03.2026.
+- Borrowers who availed additional credit under CGSE are not eligible up to the limit already availed under CGSE.
+
+Eligible borrowers (scheduled passenger airline sector):
+- Outstanding credit facilities (fund and non-fund) from MLIs as on 31.03.2026.
+- Standard (excluding SMA-2) as on 31.03.2026.
+
+Guarantee Fees: Nil (as stated on the official product page).
+
+Interest rate cap (except Airline): Banks/FIs — MSMEs EBLR+0.75%; Non-MSMEs MCLR+0.75% with a cap of 9% p.a. NBFCs: ROI shall not exceed 13% p.a. Airline: as per board-approved policy of the lending institution.
+
+Official documents listed on the page include: ECLGS 5.0 Letter to MLI; ECLGS 5.0 Operational Guidelines; FAQs_ECLGS_5_0_updated as on 07072026.

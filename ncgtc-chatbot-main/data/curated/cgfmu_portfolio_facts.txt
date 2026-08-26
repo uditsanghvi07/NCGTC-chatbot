@@ -1,0 +1,32 @@
+CGFMU — Credit Guarantee Fund for Micro Units. Curated from the official NCGTC product page.
+
+Official page: https://www.ncgtc.in/en/product-details/CGFMU/Credit-Guarantee-Fund-for-Micro-Units-(CGFMU)
+Also related to MUDRA / PMMY. This is not a simple per-loan lock-in scheme like some other NCGTC products; micro-loan cover is described with a portfolio payout cap.
+
+Date of commencement: 18.04.2016
+Sponsored by: Department of Financial Services, Ministry of Finance
+
+Objective: Collateral-free micro loans up to Rs.20 lakh and overdraft facility up to Rs.10,000 under Pradhan Mantri MUDRA Yojana, and collateral-free loans above Rs.10 lakh and up to Rs.20 lakh to Self Help Groups, for financial inclusion.
+
+Eligible lenders: Banks / NBFCs / MFIs / Other Financial Intermediaries conforming to certain eligibility criteria.
+
+Eligible borrower:
+- New or existing micro unit / enterprise under PMMY or as defined in the MSMED Act, 2006 (as amended), whose credit requirement is within the specified PMMY limit (presently Rs.10 lakh)
+- Overdraft under PMJDY (loan limit Rs.10,000)
+- SHGs whose loan is above Rs.10 lakh and up to Rs.20 lakh
+
+Interest rate cap: Nil
+
+Guarantee fees — Micro loans and Overdraft:
+- First year: Standard Basic Rate (SBR) of 1% p.a. of sanctioned amount on Micro Loans
+- Subsequent years: SBR of 1% p.a. of outstanding amount as on April 01 of the Financial Year on term loans, and SBR of 1% p.a. of sanctioned amount on working capital loans
+
+Guarantee fees — SHGs:
+0.25% p.a. (pro rata for the period remaining in the year) and thereafter on renewals at 0.5% p.a. on outstanding balance.
+
+Guarantee coverage:
+- Micro Loans & Overdraft: 75% of 97% of Amount in Default, subject to maximum pay-out cap of 15% of portfolio a year
+- SHG Loans: 75% of amount in default. No cap on maximum pay-out
+- Risk premium as per applicability
+
+Do not answer CGFMU questions using CGFSI Stand-Up India slabs or CGSS start-up cover percentages.

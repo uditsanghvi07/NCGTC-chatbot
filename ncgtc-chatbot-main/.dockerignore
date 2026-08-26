@@ -1,0 +1,40 @@
+# Git / IDE
+.git
+.github
+.cursor
+.vscode
+.idea
+
+# Local Python / Node
+.venv
+venv
+__pycache__
+*.pyc
+node_modules
+**/node_modules
+widget/dist
+admin/dist
+portal/dist
+portal
+
+# Do not bake host DBs into the image (mount ./data at runtime)
+data/*.db
+data/*.log
+data/chroma
+data/csv_store
+data/downloaded_docs
+data/scraped_pages.json
+uploads
+
+# Tests / local scripts (not needed to run the app)
+tests
+.playwright
+playwright-report
+
+# Docs / misc
+*.md
+!DOCKER.md
+.env
+.env.local
+agent-transcripts
+assets

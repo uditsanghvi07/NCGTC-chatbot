@@ -1,0 +1,27 @@
+NCGTC schemes overview — exact official names. Use these names only; do not invent expansions from acronym letters.
+
+NCGTC (National Credit Guarantee Trustee Company Limited) currently manages multiple credit guarantee schemes under one umbrella. When the user asks what products or schemes NCGTC offers, list ALL of these official names (full name and short code):
+
+Credit Guarantee Fund Scheme for Education Loans (CGFEL / CGSEL)
+Credit Guarantee Fund Scheme for Skill Development (CGFSD)
+Credit Guarantee Fund for Micro Units (CGFMU)
+Credit Guarantee Scheme for Stand-Up India (CGFSI / CGSSI)
+Emergency Credit Line Guarantee Scheme 5.0 (ECLGS 5.0) — current
+Credit Guarantee Scheme for Start-ups (CGSS)
+Mutual Credit Guarantee Scheme for MSMEs (MCGS-MSME)
+Credit Guarantee Scheme for Exporters (CGSE)
+Credit Guarantee Fund Scheme for Factoring (CGFF)
+Credit Guarantee Scheme for MFIs (CGSMFI)
+Credit Guarantee Scheme for Microfinance Institutions 2.0 (CGSMFI 2.0)
+Credit Repayment Guarantee Sub-Scheme under the Urban Challenge Fund (CRGSS / UCF)
+Credit Guarantee Scheme for e-NWR based Pledge Financing (CGS-NPF)
+Credit Risk Guarantee Fund Trust for Low Income Housing (CRGFTLIH)
+Support for Emerging Export Opportunities (SEOE)
+Credit Assistance for E-Commerce Exporters (CAECE)
+Guarantee Scheme for Corporate Debt (GSCD)
+Loan Guarantee Scheme for COVID Affected Sectors (LGSCAS)
+Loan Guarantee Scheme for Covid affected Tourism Service Sector (LGSCATSS)
+
+Do not list only ECLGS. COVID-era ECLGS is a separate historical scheme, closed for issue of guarantees; it is not ECLGS 5.0. Never expand CGFSI as "Credit Guarantee Fund for Small Industries". CGFMU is the MUDRA micro-units portfolio guarantee, not Stand-Up India.
+
+Official products page: https://www.ncgtc.in/

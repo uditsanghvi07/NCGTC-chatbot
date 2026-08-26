@@ -1,0 +1,25 @@
+CGFSI / CGSSI — Credit Guarantee Scheme for Stand-Up India. Curated from the official NCGTC product page.
+
+Official page: https://www.ncgtc.in/en/product-details/CGFSI/Credit-Guarantee-Scheme-for-Stand-Up-India-(CGSSI)
+Also called CGSSI. This is not CGSS (Start-ups) and not CGFMU (MUDRA micro units).
+
+Date of commencement: 25.04.2016
+Sponsored by: Department of Financial Services, Ministry of Finance
+
+Objective: Collateral-free loans to SCs/STs/Women entrepreneurs for setting up Green Field Enterprises in the non-farm sector and agri-allied activities (excluding crop loans, land improvement such as canals, irrigation, wells). It is for greenfield enterprises as stated on the official page.
+
+Quantum of assistance: above Rs.10 lakh and up to Rs.100 lakh (inclusive of working capital)
+
+Guarantee coverage (slab table from the official page):
+A | Credit facility between Rs.10 lakh to Rs.50 lakh | 80% of the amount in default | Maximum ceiling Rs.40 lakh
+B | Credit facility above Rs.50 lakh up to Rs.100 lakh (in addition to coverage under A) | 50% of amount in default | Overall ceiling Rs.65 lakh (i.e. Rs.40 lakh + Rs.25 lakh)
+
+Eligible lenders: All Scheduled Commercial Banks (SCBs)
+Eligible borrowers: Scheduled Caste (SC) / Scheduled Tribe (ST) / Women borrowers, above 18 years of age.
+
+Interest rate cap: 3% p.a. over the Base Rate + tenor premium.
+Guarantee Fees: Standard rate @ 0.85% p.a. on the sanctioned amount plus Risk Premium, if applicable.
+
+Status note: The official documents list includes "Intimation regarding closure of CGSSI on 31st March 2025". If the user asks whether the scheme is currently open, state that this closure intimation is listed on the product page and they should confirm current status with NCGTC or the MLI. Do not ignore that closure document.
+
+Do not apply CGSS start-up 85%/75% cover or CGFMU portfolio payout caps to this scheme.

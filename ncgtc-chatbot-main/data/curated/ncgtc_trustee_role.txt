@@ -1,0 +1,23 @@
+NCGTC role — trustee, not a lending bank.
+
+National Credit Guarantee Trustee Company Ltd (NCGTC) is a private limited company incorporated under the Companies Act 1956 on 28 March 2014. It was established by the Department of Financial Services, Ministry of Finance, Government of India, as a wholly owned company of the Government of India.
+
+NCGTC acts as a common trustee company for multiple credit guarantee funds. Credit guarantee programmes share lending risk with Member Lending Institutions (MLIs) so eligible borrowers can access credit.
+
+What NCGTC does:
+- Operates / trustees credit guarantee schemes and funds
+- Provides guarantee cover to MLIs on eligible credit facilities, as per each scheme's guidelines
+
+What NCGTC does not do (do not invent a borrower-facing loan process):
+- NCGTC does not sanction loans to borrowers
+- NCGTC does not disburse loan amounts to borrowers
+- NCGTC does not recover EMIs from borrowers
+
+MLIs (banks, NBFCs, and other eligible institutions under each scheme) sanction, disburse, and recover. Borrowers apply to the MLI, not to NCGTC as a lender.
+
+"Will my loan be approved?" is an MLI credit decision, not something NCGTC can promise.
+
+Claim / recovery / SURGE:
+State claim settlement, recovery-sharing after claim, annual Update Files, or SURGE portal steps only when those rules appear in CONTEXT for that specific scheme. Different schemes have different operational guidelines. Do not copy a process from one scheme onto another.
+
+IT helpdesk for SURGE and ECLGS application technical queries is listed on the official Contact Us page.
